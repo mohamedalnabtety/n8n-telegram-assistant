@@ -1,0 +1,25 @@
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:1.71.0
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_PERSONALIZATION_ENABLED: "false"
+      N8N_VERSION_NOTIFICATIONS_ENABLED: "false"
+      N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS: "true"
+      N8N_LOG_LEVEL: info
+      N8N_RUNNERS_ENABLED: "true"
+    ports:
+      - "127.0.0.1:5678:5678"
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./scripts:/opt/telegram-assistant/scripts:ro
+      - ./workspace:/opt/telegram-assistant/workspace
+      - assistant_tmp:/tmp/telegram-assistant
+    user: "1000:1000"
+
+volumes:
+  n8n_data:
+  assistant_tmp:
