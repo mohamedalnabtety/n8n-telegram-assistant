@@ -1,0 +1,82 @@
+{
+  "name": "Telegram Assistant Error Handler",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "b2e1d4f5-7c32-4d9f-8b21-6d3c8f0e2201",
+      "name": "Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const execution = $json.execution || {};\nconst workflow = $json.workflow || {};\nconst trigger = $json.trigger || {};\nconst error = execution.error || {};\nconst message = String(error.message || 'unknown error').slice(0, 400);\nconst node = String(error.node && error.node.name ? error.node.name : 'unknown').slice(0, 80);\nconst name = String(workflow.name || 'workflow').slice(0, 80);\nconst id = String(execution.id || '').slice(0, 40);\nconst lastNodeExecuted = String(execution.lastNodeExecuted || '').slice(0, 80);\n\nconst lines = [\n  `Workflow failed: ${name}`,\n  `Node: ${node}`,\n  `Last executed: ${lastNodeExecuted || 'none'}`,\n  `Execution: ${id || 'unknown'}`,\n  `Error: ${message}`,\n];\n\nreturn [{ json: { text: lines.join('\\n') } }];"
+      },
+      "id": "b2e1d4f5-7c32-4d9f-8b21-6d3c8f0e2202",
+      "name": "Format Error",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://api.telegram.org/bot{{ $env.TELEGRAM_BOT_TOKEN }}/sendMessage",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ chat_id: $env.TELEGRAM_ADMIN_CHAT_ID, text: $json.text, disable_web_page_preview: true }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "b2e1d4f5-7c32-4d9f-8b21-6d3c8f0e2203",
+      "name": "Notify Admin",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        0
+      ],
+      "onError": "continueRegularOutput"
+    }
+  ],
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Format Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Error": {
+      "main": [
+        [
+          {
+            "node": "Notify Admin",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true
+  },
+  "staticData": null,
+  "pinData": {},
+  "active": false
+}
