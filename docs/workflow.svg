@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="828" viewBox="0 0 760 828" role="img" aria-label="Workflow pipeline">
+<rect width="100%" height="100%" fill="#f6f7f9"/>
+<text x="32" y="44" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" fill="#2b3644">Telegram System Assistant</text>
+<text x="32" y="64" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" fill="#6b7787">workflows/telegram-assistant.json</text>
+<rect x="200.0" y="84" width="360" height="46" rx="9" fill="#e8f0e9" stroke="#d3d9e2"/>
+<text x="220.0" y="112" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#28323f">Telegram Webhook</text>
+<text x="542.0" y="112" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7b8798">trigger</text>
+<line x1="380.0" y1="136" x2="380.0" y2="156" stroke="#a7b2c1" stroke-width="1.5"/>
+<path d="M 376.0 152 L 380.0 159 L 384.0 152" fill="none" stroke="#a7b2c1" stroke-width="1.5"/>
+<rect x="200.0" y="164" width="360" height="46" rx="9" fill="#eef1f6" stroke="#d3d9e2"/>
+<text x="220.0" y="192" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#28323f">Verify Request</text>
+<text x="542.0" y="192" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7b8798">code</text>
+<line x1="380.0" y1="216" x2="380.0" y2="236" stroke="#a7b2c1" stroke-width="1.5"/>
+<path d="M 376.0 232 L 380.0 239 L 384.0 232" fill="none" stroke="#a7b2c1" stroke-width="1.5"/>
+<rect x="200.0" y="244" width="360" height="46" rx="9" fill="#eaf0f6" stroke="#d3d9e2"/>
+<text x="220.0" y="272" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#28323f">Ask Model</text>
+<text x="542.0" y="272" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7b8798">http</text>
+<line x1="380.0" y1="296" x2="380.0" y2="316" stroke="#a7b2c1" stroke-width="1.5"/>
+<path d="M 376.0 312 L 380.0 319 L 384.0 312" fill="none" stroke="#a7b2c1" stroke-width="1.5"/>
+<rect x="200.0" y="324" width="360" height="46" rx="9" fill="#eef1f6" stroke="#d3d9e2"/>
+<text x="220.0" y="352" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#28323f">Parse Intent</text>
+<text x="542.0" y="352" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7b8798">code</text>
+<line x1="380.0" y1="376" x2="380.0" y2="396" stroke="#a7b2c1" stroke-width="1.5"/>
+<path d="M 376.0 392 L 380.0 399 L 384.0 392" fill="none" stroke="#a7b2c1" stroke-width="1.5"/>
+<rect x="200.0" y="404" width="360" height="46" rx="9" fill="#f1eef6" stroke="#d3d9e2"/>
+<text x="220.0" y="432" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#28323f">Prepare Payload</text>
+<text x="542.0" y="432" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7b8798">file</text>
+<line x1="380.0" y1="456" x2="380.0" y2="476" stroke="#a7b2c1" stroke-width="1.5"/>
+<path d="M 376.0 472 L 380.0 479 L 384.0 472" fill="none" stroke="#a7b2c1" stroke-width="1.5"/>
+<rect x="200.0" y="484" width="360" height="46" rx="9" fill="#f1eef6" stroke="#d3d9e2"/>
+<text x="220.0" y="512" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#28323f">Write Request</text>
+<text x="542.0" y="512" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7b8798">file</text>
+<line x1="380.0" y1="536" x2="380.0" y2="556" stroke="#a7b2c1" stroke-width="1.5"/>
+<path d="M 376.0 552 L 380.0 559 L 384.0 552" fill="none" stroke="#a7b2c1" stroke-width="1.5"/>
+<rect x="200.0" y="564" width="360" height="46" rx="9" fill="#f6efe9" stroke="#d3d9e2"/>
+<text x="220.0" y="592" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#28323f">Run Action</text>
+<text x="542.0" y="592" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7b8798">exec</text>
+<line x1="380.0" y1="616" x2="380.0" y2="636" stroke="#a7b2c1" stroke-width="1.5"/>
+<path d="M 376.0 632 L 380.0 639 L 384.0 632" fill="none" stroke="#a7b2c1" stroke-width="1.5"/>
+<rect x="200.0" y="644" width="360" height="46" rx="9" fill="#eef1f6" stroke="#d3d9e2"/>
+<text x="220.0" y="672" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#28323f">Build Reply</text>
+<text x="542.0" y="672" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7b8798">code</text>
+<line x1="380.0" y1="696" x2="380.0" y2="716" stroke="#a7b2c1" stroke-width="1.5"/>
+<path d="M 376.0 712 L 380.0 719 L 384.0 712" fill="none" stroke="#a7b2c1" stroke-width="1.5"/>
+<rect x="200.0" y="724" width="360" height="46" rx="9" fill="#eaf0f6" stroke="#d3d9e2"/>
+<text x="220.0" y="752" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#28323f">Send Reply</text>
+<text x="542.0" y="752" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7b8798">http</text>
+</svg>
